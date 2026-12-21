@@ -4,7 +4,7 @@
 </div>
 <span align="left"> <img src="https://komarev.com/ghpvc/?username=codeamin-git&label=Profile%20views&color=0e75b6&style=flat" alt="codeamin-git" /> </span> 
 <h1 align="center">Hi <img src = "https://raw.githubusercontent.com/shakilahmedatik/shakilahmedatik/main/hi.gif" width="50px" height="50px">, I'm Alamin</h1>  
-<h3 align="center">A passionate Web Developer from 🇧🇩</h3>  
+<h3 align="center">A passionate Web Developer | UK</h3>  
 
 <p align="center">
   <img
