@@ -8,7 +8,7 @@
 
 <p align="center">
   <img
-    src="https://streak-stats.demolab.com?user=codeamin-git&theme=tokyonight"
+    src="https://streak-stats.demolab.com?user=codeamin-git"
     alt="GitHub Streak"
   />
 </p>
